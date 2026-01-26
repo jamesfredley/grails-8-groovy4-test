@@ -66,14 +66,6 @@ dependencies {
     testAndDevelopmentOnly "org.webjars.npm:bootstrap-icons"
     testAndDevelopmentOnly "org.webjars.npm:jquery"
     implementation platform("org.apache.grails:grails-bom:$grailsVersion")
-    // Enforce Groovy 4.0.29 BOM to override Spring Boot 4.0.1's default of Groovy 5.0.3
-    implementation enforcedPlatform("org.apache.groovy:groovy-bom:4.0.29")
-    // Explicitly declare Groovy dependencies to override BOM constraints
-    implementation "org.apache.groovy:groovy:4.0.29"
-    implementation "org.apache.groovy:groovy-templates:4.0.29"
-    implementation "org.apache.groovy:groovy-xml:4.0.29"
-    implementation "org.apache.groovy:groovy-json:4.0.29"
-    implementation "org.apache.groovy:groovy-sql:4.0.29"
     implementation "org.apache.grails:grails-core"
     implementation "org.apache.grails:grails-data-hibernate5"
     implementation "org.apache.grails:grails-databinding"
